@@ -1,0 +1,271 @@
+body {
+    background-image: url('./img/Tokyo.jpg');
+    background-size: cover;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    background-color: #0d1b2a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    padding: 6px;
+    border-radius: 5px;
+    border: none;
+}
+
+.search-box button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.search-btn {
+    background-color: #2a9d8f;
+    color: white;
+}
+
+.clear-btn {
+    background-color: #e76f51;
+    color: white;
+}
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+    color: white;
+    }
+  
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0, 90, 100, 0.8), rgba(0, 0, 0, 0.3));
+}
+
+.hero-content {
+    position: relative;
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.hero button {
+    background-color: #00a896;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background-color: #028090;
+}
+
+.social-bar {
+    position: fixed;
+    left: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    z-index: 10;
+  }
+  
+.social-bar a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-bar a:hover {
+    color: #00a896;
+    transform: scale(1.2);
+}
+
+.about-page {
+    box-sizing: border-box;
+    position: relative;
+    padding: 100px;
+    color: white;
+    min-height: 100vh;
+}
+
+.about-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0, 90, 100, 0.8), rgba(0, 0, 0, 0.6));
+    z-index: -1;
+}
+
+.team {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.member {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.contact-section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 80px;
+    color: white;
+}
+
+.contact-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0,90,100,0.8), rgba(0,0,0,0.5));
+    z-index: 0;
+}
+
+.contact-container {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.contact-left h1 {
+    font-size: 60px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.contact-left p {
+    font-size: 18px;
+}
+
+.contact-form {
+    width: 450px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.input-group input,
+.input-group textarea {
+    padding: 10px;
+    border: none;
+    border-bottom: 1px solid white;
+    background: transparent;
+    color: white;
+    outline: none;
+}
+
+.input-group textarea {
+    resize: none;
+    height: 100px;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #00a896;
+    border: none;
+    color: white;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #028090;
+}
+
+.search-results {
+    position: absolute;
+    top: 20px;
+    right: 80px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 5;
+    color: black;
+}
+  
+.result-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+  
+.result-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+  
+.result-card h3 {
+    padding: 15px;
+    margin: 0;
+}
+  
+.result-card p {
+    padding: 0 15px;
+    font-size: 14px;
+}
